@@ -1,13 +1,7 @@
 
 ---
 ? ''
-: - octodns:
-      cloudflare:
-        proxied: false
-    ttl: 300
-    type: A
-    value: 192.254.189.20
-  - ttl: 300
+: - ttl: 300
     type: MX
     values:
     - exchange: aspmx.l.google.com.
@@ -86,11 +80,6 @@ callisto:
 #  value:
 #    exchange: lists.grumpydude.com.
 #    preference: 0
-
-test:
-- ttl: 300
-  type: TXT
-  value: update 2 to test txt entry
 
 trinity:
   octodns:
