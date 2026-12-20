@@ -23,6 +23,16 @@
   - ttl: 300
     type: TXT
     value: v=spf1 include:_spf.google.com ~all
+  # Only Let's Encrypt may issue certificates, and nobody may issue wildcards.
+  - ttl: 300
+    type: CAA
+    values:
+    - flags: 0
+      tag: issue
+      value: letsencrypt.org
+    - flags: 0
+      tag: issuewild
+      value: ';'
 
 callisto:
   octodns:
