@@ -33,6 +33,9 @@ processors:
       #
       # - callisto
       - /dynamic-/
+      # sv.grumpydude.com and every name under it are managed elsewhere
+      # (grumpyLab): never create, change or delete them from here.
+      - /^(.+\.)?sv$/
 
   # include-names:
   #   class: octodns.processor.filter.NameAllowlistFilter
