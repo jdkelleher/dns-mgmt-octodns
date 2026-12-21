@@ -1,13 +1,7 @@
 
 ---
 ? ''
-: - octodns:
-      cloudflare:
-        proxied: false
-    ttl: 300
-    type: A
-    value: 10.0.0.1
-  - ttl: 300
+: - ttl: 300
     type: MX
     value:
       exchange: list-test.grumpydude.com.
